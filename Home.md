@@ -2,7 +2,7 @@
 
 [1. Vision](https://github.com/CarroForslund/fsjs-web-app/wiki/1.-Vision)
 
-[3. Krav](https://github.com/CarroForslund/fsjs-web-app/issues) _(Länk till issues page)_
+[3. Krav](https://github.com/CarroForslund/fsjs-web-app/issues)
 
 [3. Tekniskt](https://github.com/CarroForslund/fsjs-web-app/wiki/2.-Tekniskt)
 
