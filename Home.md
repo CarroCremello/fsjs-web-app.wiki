@@ -1,1 +1,1 @@
-Dokumentation för projektet Hitta Hashtagen. LKicka på länkarna i listan till höger för att se aktuell dokumentation.
+Dokumentation för projektet Hitta Hashtagen. Klicka på länkarna i listan till höger för att se aktuell dokumentation.
