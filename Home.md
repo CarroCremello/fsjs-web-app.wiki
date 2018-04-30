@@ -1,4 +1,4 @@
-Dokumentation för projektet Hitta Hashtagen.
+## Dokumentation för projektet Hitta Hashtagen.
 
 [1. Vision](https://github.com/CarroForslund/fsjs-web-app/wiki/1.-Vision)
 
